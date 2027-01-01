@@ -1,1 +1,1 @@
-# ml-foundations: ML basics built from scratch
+# ml-foundations
